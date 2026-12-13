@@ -3,13 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>개인 포트폴리오</title>
+    <title>윤수현의 포트폴리오</title>
     <style>
-        body { font-family: -apple-system, sans-serif; line-height: 1.6; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #24292f; }
+        body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.6; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #24292f; }
         h1 { border-bottom: 2px solid #0969da; padding-bottom: 10px; color: #0969da; }
-        section { margin-top: 30px; }
-        h2 { font-size: 1.2rem; color: #1f2328; }
+        section { margin-top: 32px; }
+        h2 { font-size: 1.25rem; color: #1f2328; border-left: 4px solid #0969da; padding-left: 10px; }
         ul { padding-left: 20px; }
+        li { margin-bottom: 6px; }
+        .badge { background: #ddf4ff; color: #0969da; font-size: 0.8rem; padding: 2px 8px; border-radius: 12px; margin-left: 6px; }
+        .project-card { border: 1px solid #d0d7de; border-radius: 8px; padding: 16px; margin-bottom: 16px; background: #f6f8fa; }
+        .project-header { display: flex; justify-content: space-between; align-items: center; }
+        .project-header h3 { margin: 0; color: #0969da; }
+        .period { font-size: 0.85rem; color: #57606a; }
+        .tag { display: inline-block; background: #eaeef2; color: #24292f; font-size: 0.8rem; padding: 2px 8px; border-radius: 6px; margin-right: 6px; }
     </style>
 </head>
 <body>
@@ -21,14 +28,28 @@
     <section>
         <h2>🛠️ 기술 스택</h2>
         <ul>
-            <li>HTML5 / CSS3 / JavaScript</li>
-            <li>Git & GitHub</li>
-            <li>PYTHON / C++</li>
+            <li><strong>[Frontend]</strong> HTML5 / CSS3 / JavaScript <span class='badge'>중급</span></li>
+            <li><strong>[Collaboration]</strong> Git & GitHub <span class='badge'>중급</span></li>
+            <li><strong>[Backend / Scripting]</strong> Python <span class='badge'>중급</span></li>
+            <li><strong>[Programming]</strong> C++ <span class='badge'>초급</span></li>
         </ul>
     </section>
     <section>
+        <h2>🚀 프로젝트</h2>
+        
+        <div class="project-card">
+            <div class="project-header">
+                <h3>개인 포트폴리오 웹페이지 구축</h3>
+                <span class="period">2026-11 ~ 2026-12</span>
+            </div>
+            <p>GitHub Pages를 활용한 정적 포트폴리오 제작 및 Python 객체지향 생성기로 리팩터링</p>
+            <div class="tags"><span class='tag'>#HTML</span> <span class='tag'>#CSS</span> <span class='tag'>#Python</span> <span class='tag'>#OOP</span></div>
+        </div>
+        
+    </section>
+    <section>
         <h2>📬 연락처</h2>
-        <p>Email: soohyun0335@hufs.ac.kr</p>
+        <p>Email: <a href="mailto:soohyun0335@hufs.ac.kr">soohyun0335@hufs.ac.kr</a></p>
     </section>
 </body>
 </html>
